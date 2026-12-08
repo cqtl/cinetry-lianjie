@@ -48,6 +48,14 @@
         "priority": 54
     },
     {
+        "id": "360",
+        "name": "360",
+        "baseUrl": "https://360zy.com/api.php/provide/vod",
+        "group": "normal",
+        "enabled": true,
+        "priority": 54
+    },
+    {
         "id": "hsck",
         "name": "黄色仓库",
         "baseUrl": "https://hsckzy.vip/api.php/provide/vod",
