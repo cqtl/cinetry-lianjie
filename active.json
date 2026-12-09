@@ -64,6 +64,22 @@
         "priority": 12
     },
     {
+        "id": "ikun",
+        "name": "ikun",
+        "baseUrl": "https://ikunzyapi.com/api.php/provide/vod",
+        "group": "normal",
+        "enabled": true,
+        "priority": 14
+    },
+    {
+        "id": "xinlang",
+        "name": "新浪",
+        "baseUrl": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
+        "group": "normal",
+        "enabled": true,
+        "priority": 16
+    },
+    {
         "id": "hsck",
         "name": "黄色仓库",
         "baseUrl": "https://hsckzy.vip/api.php/provide/vod",
