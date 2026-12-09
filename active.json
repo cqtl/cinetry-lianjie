@@ -37,7 +37,7 @@
         "baseUrl": "https://www.mdzyapi.com/api.php/provide/vod",
         "group": "normal",
         "enabled": true,
-        "priority": 46
+        "priority": 6
     },
     {
         "id": "modudongman",
@@ -45,7 +45,7 @@
         "baseUrl": "https://caiji.moduapi.cc/api.php/provide/vod",
         "group": "normal",
         "enabled": true,
-        "priority": 54
+        "priority": 8
     },
     {
         "id": "360",
@@ -53,7 +53,7 @@
         "baseUrl": "https://360zy.com/api.php/provide/vod",
         "group": "normal",
         "enabled": true,
-        "priority": 54
+        "priority": 10
     },
     {
         "id": "hsck",
@@ -91,5 +91,12 @@
         "group": "premium",
         "enabled": true,
         "priority": 19
+    },{
+        "id": "lebo",
+        "name": "乐播_CMS",
+        "baseUrl": "https://lbapi9.com/api.php/provide/vod",
+        "group": "premium",
+        "enabled": true,
+        "priority": 20
     }
 ]
