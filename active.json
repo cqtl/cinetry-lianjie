@@ -56,6 +56,14 @@
         "priority": 10
     },
     {
+        "id": "niuniu",
+        "name": "牛牛",
+        "baseUrl": "https://api.niuniuzy.me/api.php/provide/vod",
+        "group": "normal",
+        "enabled": true,
+        "priority": 12
+    },
+    {
         "id": "hsck",
         "name": "黄色仓库",
         "baseUrl": "https://hsckzy.vip/api.php/provide/vod",
@@ -98,5 +106,19 @@
         "group": "premium",
         "enabled": true,
         "priority": 20
+    },{
+        "id": "155",
+        "name": "155_CMS",
+        "baseUrl": "https://155api.com/api.php/provide/vod",
+        "group": "premium",
+        "enabled": true,
+        "priority": 21
+    },{
+        "id": "lajiao",
+        "name": "辣椒_CMS",
+        "baseUrl": "http://lajiaozy.com/api.php/provide/vod",
+        "group": "premium",
+        "enabled": true,
+        "priority": 22
     }
 ]
